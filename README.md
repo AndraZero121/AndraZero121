@@ -20,11 +20,11 @@
 I'm the **Founder & COO of [Novarsity](https://github.com/untrustnova)**, a digital services studio where I set technical direction and build backend systems that keep everything running.
 
 - 🏢 Leading engineering & architecture decisions at **Novarsity**
-- 🌐 Main focus: **Web Development**, with **PHP (Laravel)** and **Go** as my primary stack
+- 🌐 Main focus: **Web Development**, with **PHP (Laravel)** and **JavaScript** as my primary stack
 - 🔥 Turning coffee into code since 2020
 - ⚙️ Reliability-first: logs, tracing, health checks, graceful shutdown
 - 🚀 Building **Nova.js** — a JavaScript framework powered by the **Bun** runtime, integrated with [**Seishiro**](https://nakikoneko.gitbook.io/seishiroapi/)
-- 📚 Currently learning **DevOps & Server Configuration**
+- 📚 Currently learning **Golang (Go) & Rust**
 - 🐧 Daily driver: Arch Linux (I'm use Arch btw.) + Hyprland (also comfortable across Debian, Ubuntu & Windows 11)
 - 🤝 Open to collaborate on web-heavy or systems-level projects! :3
 
