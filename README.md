@@ -13,8 +13,8 @@
 
 ---
 
-<img align="right" width="180" src="https://media1.tenor.com/m/ZUu2eKdA8BwAAAAd/petting-shiroko-shiroko-fumo.gif" alt="shiroko gif" />
 
+<img align="right" width="180" src="https://media1.tenor.com/m/ZUu2eKdA8BwAAAAd/petting-shiroko-shiroko-fumo.gif" alt="shiroko gif" />
 ## 👨‍💻 About Me
 
 I'm the **Founder & COO of [Novarsity](https://github.com/untrustnova)**, a digital services studio where I set technical direction and build backend systems that keep everything running.
