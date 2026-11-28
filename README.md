@@ -114,7 +114,7 @@ I'm the **Founder of [Novarsity](https://github.com/untrustnova)**, a digital se
 
 ## 🎯 Featured Projects
 
-[![Kuzunoha](https://socialify.git.ci/AndraZero121/kuzunoha/image?theme=Dark&name=1&description=1&language=1&owner=1)](https://github.com/AndraZeo121/kuzunoha)
+[![Kuzunoha](https://socialify.git.ci/AndraZero121/kuzunoha/image?theme=Dark&name=1&description=1&language=1&owner=1)](https://github.com/AndraZero121/kuzunoha)
 [![Rusters CLI](https://socialify.git.ci/untrustnova/rusters-cli/image?theme=Dark&name=1&description=1&language=1&owner=1)](https://github.com/untrustnova/rusters-cli)
 
 > *Check out my repositories for more projects, and explore [Novarsity](https://github.com/untrustnova) for our studio's work.*
