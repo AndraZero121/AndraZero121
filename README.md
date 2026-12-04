@@ -9,7 +9,7 @@
 [![StackOverflow](https://img.shields.io/badge/StackOverflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/23950465/andrazero121)
 [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/novarsitydigiind)
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=6AD600&vCenter=true&width=650&lines=Founder+%26+COO+at+Novarsity;Web+Developer%3A+PHP+(Laravel)+%26+Go;Learning+DevOps+%26+Server+Configuration;Building+Nova.js+-+a+JS+Framework+on+Bun;Gamers+and+Animanga+Lovers" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=6AD600&vCenter=true&width=650&lines=Founder+%26+COO+at+Novarsity;Web+Developer%3A+PHP+(Laravel),+Go+%26+Rust;Learning+DevOps,+Infrastructure+%26+Server+Configuration;Building+Nova.js+-+a+JS+Framework+on+Bun;Building+Kuzunoha+on+Rust;Gamers+and+Animanga+Lovers" alt="Typing SVG" />
 
 ---
 
