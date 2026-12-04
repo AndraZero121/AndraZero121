@@ -1,13 +1,13 @@
 <!-- Hero -->
 # 👋 Hi, I'm Andra
-### Founder of [@Novarsity](https://github.com/untrustnova) · Web Developer (PHP · Laravel · Go · Rust)
+### One of the Founder of [Novarsity](https://github.com/untrustnova) · Backend Developer (PHP · Laravel · Go · Rust)
 
 [![Discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/v597hVKRpm)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/diandraanursa/)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AndraZero121)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/andrazero121/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/notonlyandra/)
 [![StackOverflow](https://img.shields.io/badge/StackOverflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/23950465/andrazero121)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/AndraZero121)
+[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/novarsitydigiind)
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=6AD600&vCenter=true&width=650&lines=Founder+%26+COO+at+Novarsity;Web+Developer%3A+PHP+(Laravel)+%26+Go;Learning+DevOps+%26+Server+Configuration;Building+Nova.js+-+a+JS+Framework+on+Bun;Gamers+and+Animanga+Lovers" alt="Typing SVG" />
 
@@ -21,12 +21,12 @@
 I'm the **Founder of [Novarsity](https://github.com/untrustnova)**, a digital services studio where I set technical direction and build backend systems that keep everything running.
 
 - 🏢 Leading engineering & architecture decisions at **Novarsity**
-- 🌐 Main focus: **Web Development**, with **PHP (Laravel)** and **JavaScript** as my primary stack
+- 🌐 Main focus: **Web Development**, with **PHP (Laravel)** and **JavaScript & TypeScript (Bun)** as my primary stack
 - 🔥 Turning coffee into code since 2020
 - ⚙️ Reliability-first: logs, tracing, health checks, graceful shutdown
-- 🚀 Building **Nova.js** — a JavaScript framework powered by the **Bun** runtime, integrated with [**Seishiro**](https://nakikoneko.gitbook.io/seishiroapi/)
-- 📚 Currently learning **Golang (Go) & Rust**
-- 🐧 Daily driver: Arch Linux (I'm use Arch btw.) + Hyprland (also comfortable across Debian, Ubuntu & Windows 11)
+- 🚀 Building **Nova.js** — a JavaScript framework powered by the **Bun** runtime, integrated with [**Seishiro**](https://nakikoneko.gitbook.io/seishiroapi/) and **Kuzunoha** — A tool that helps you to montoring your uptime and telementry.
+- 📚 Currently learning **Golang (Go) & Rust**, also in **DevOps and Infrastructure**
+- 🐧 Daily driver: Arch Linux (I'm use Arch btw.) + Hyprland with Caelestia Shell (also comfortable across Debian, Ubuntu & Windows 11)
 - 🤝 Open to collaborate on web-heavy or systems-level projects! :3
 
 ---
@@ -50,7 +50,7 @@ I'm the **Founder of [Novarsity](https://github.com/untrustnova)**, a digital se
 
 ## 🧭 What I Focus On / Improving
 
-- **Web Development** — building and maintaining web apps & platforms with PHP (Laravel) and Go
+- **Web Development** — building and maintaining web apps & platforms with PHP (Laravel), Rust and Go
 - **DevOps & Server Configuration** — currently deepening my skills here: deployments, containerization, server hardening
 - **API Design** — clean routes, idempotency, pagination, rate limiting
 - **Security** — input validation, authZ/authN, OWASP Top 10 awareness
@@ -147,6 +147,6 @@ I'm the **Founder of [Novarsity](https://github.com/untrustnova)**, a digital se
 
 <img src="https://visitor-badge.laobi.icu/badge?page_id=AndraZero121.AndraZero121" alt="visitors">
 
-<i>✨ "Just enjoy your passion." - AndraZero121 ✨</i>
+<i>✨ "Just enjoy your passion, and be happy with what you have right now." - AndraZero121 ✨</i>
 
 <img src="https://i.pinimg.com/originals/a5/5f/3a/a55f3a50c3e6737c179769f973315477.gif" width="400" />
